@@ -1,0 +1,10 @@
+Answers go here!
+1. line 249: change to invaders[invaderRow][invaderCol]: match the index as the one on line 252. 
+
+2. There was a semicolon after the if statement on line 27. 
+
+3. No iterative step in the for loop (rowIdx++). 
+
+4. Input variables for line 218 are swapped. 
+
+5. 
